@@ -18,7 +18,7 @@ bun_koernerbroetchen | Bun Körnerbrötchen | Oberteil, Unterteil | págs. 54-55
 bun_hamburger_royal | Bun Hamburger Royal | Oberteil, Unterteil | págs. 58-59, 63
 bun_big_mac | Bun Big Mac | Oberteil, Mittelteil, Unterteil | pág. 57
 bun_big_tasty | Bun Big Tasty | Oberteil, Unterteil | pág. 57
-bun_mcrib | Bun McRib | Oberteil, Unterteil; también se usa en McChicken Classic, confirmado por Walter | pág. 60
+bun_mcrib | Bun McRib | Oberteil, Unterteil; también se usa en McChicken Classic | pág. 60
 bun_mccrispy | Bun McCrispy | Oberteil, Unterteil | pág. 61
 wrap_tortilla | Bun Wrap Tortilla | base de wrap, sin Oberteil separado | págs. 53, 62
 
